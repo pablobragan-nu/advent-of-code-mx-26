@@ -1,0 +1,25 @@
+# Clojure
+.cpcache/
+.clj-kondo/.cache/
+.lsp/.cache/
+.nrepl-port
+.lein-*
+target/
+classes/
+pom.xml.asc
+*.class
+*.jar
+.calva/output-window/
+.portal/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Puzzle inputs / env
+input*.txt
+.env
+.DS_Store
